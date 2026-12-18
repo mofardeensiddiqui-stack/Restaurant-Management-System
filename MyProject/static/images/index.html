@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PROJECT</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"rel="stylesheet"/>
+ <style>
+    .bg-mycolor1
+    {
+        background: yellow;
+    }
+    .bg-mycolor2
+    {
+        background:#1B5E20;
+    }
+    .text-mycolor1
+    {
+        color:#E91E63;
+    }
+    .slider
+    {
+        min-height: 450px;
+        background: linear-gradient(rgba(0,0,0,.6)) , url("images/p9_kw.width-1300.jpg");
+        background-size: cover;
+        padding-top: 10%;
+        background-attachment: fixed;
+    }
+    .s
+    {
+        min-height: 200px;
+
+    }
+    .contactus
+    {
+        min-height: 400px;
+
+    }
+    .ufooter
+    {
+        min-height: 300px;
+    }
+    .bfooter
+    {
+        min-height: 50px;
+    }
+    .servicecard:hover{
+        transform: scale(1.1);
+        transition: 2s;
+    }
+    .servicecard{
+        transition: 2s;
+    }
+    .gallery{
+        min-height: 400px;
+    }
+    .team{
+        min-height: 200px;
+    }
+    .imgteam{
+        height: 300px;
+    }
+    .menutext{
+        font-size: 20px;
+    }
+    .category{
+        min-height: 200px;
+    }
+    .caticon{
+        border: 1px solid grey;
+        border-radius: 50%;
+        transition: 2s;
+    }
+    .caticon:hover{
+        background: orange;
+        color: white;
+        transition: 2s;
+    }
+    .whyus{
+        min-height: 300px;
+    }
+    #menu{
+        background: transparent !important
+    }
+    #menu ul li a:hover{
+        color: white !important;
+        transition: .3s;
+    }
+    .whyic{
+      height: 70px;
+      width: 70px;
+      font-size: 35px;
+      border: 1px solid black;
+      border-radius: 10px;
+      padding: 10px;
+    }
+    .iccontact{
+      height: 40px;
+      width: 40px;
+      font-size: 20px;
+      padding: 11px;
+      border-radius: 50%;
+      border: 1px solid white;
+    }
+    .t{
+      height: 50px;
+    }
+    .ta{
+      height: 120px;
+    }
+ </style>
+</head>
+  <body>
+    <div class="container-fluid">
+        <div class="row ttop py-4">
+        <div class="col-sm-10 mx-auto">
+                <div class="row">
+                    <div class="col-sm-3">
+                        <div class="fs-3">Coders<b class="text-mycolor1">Adda</b></div>
+                    </div>
+                    <div class="col-sm-3">
+                        <b>
+                            <i class="fa-solid fa-phone-volume"></i>Call Us</b><br/>8081166200
+                    </div>
+                    <div class="col-sm-3">
+                        <b>
+                            <i class="fa-solid fa-envelope"></i>Mail Us</b><br/>mofardeensiddiqui@gmail.com
+                    </div>
+                    <div class="col-sm-3 text-end">
+                        <a href="#"class="btn bg-mycolor1 rounded-pill">Contact Us</a>
+                    </div>
+                </div>
+              </div>
+        </div>
+
+        <!--start menu-->
+             <div class="row bg-mycolor1"style="min-height:45px;">
+                <div class="col-sm-8 mx-auto">
+                    <nav class="navbar navbar-expand-lg bg-body-tertiary" id="menu">
+  <div class="container-fluid">
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">
+            <i class="fa-solid fa-house"></i>
+            Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">
+            <i class="fa-solid fa-address-card"></i>
+            About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">
+            <i class="fa-brands fa-servicestack"></i>
+            Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Product</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Gallery</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Help</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Login</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Dropdown
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        
+      </ul>
+       
+    </div>
+  </div>
+</nav>
+                </div>
+             </div>
+        <!--end menu-->
+
+        <!--start slider-->
+        <div class="row slider">
+            <div class="text-center fs-1 text-light">Welcome to Edu <b class="text-mycolor1">Hub</b> Private Limited</div>
+            <div class="text-light text-center">
+                Lorem Ipsum is simply dummy text of the printing and typesetting<br/>
+                 industry.Lorem Ipsum has been the industry's standard dummy text<br/>
+                 ever since the 1500s, when an unknown printer took a galley <br/>
+                 of type and scrambled it to make a type specimen book. <br/><br/>
+                 <a href="#"class="btn bg-mycolor1 rounded-pill">REGISTER NOW</a>
+            </div>
+
+        </div>
+        <!--end slider-->
+        <!--start services-->
+        <div class="row">
+            <div class="col-sm-10 mx-auto">
+                <div class="row my-5">
+                <div class="col-sm-3"> 
+                    <!--start services card-->
+                    <div class="card mx-auto shadow-lg p-3 border-0 servicecard">
+  <img src="images/p9_kw.width-1300.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title text-center">Google Phones</h5>
+    <p class="card-text text-center">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <center><a href="#" class="btn btn-outline-danger">Know More</a></center>
+  </div>
+</div>
+                    <!--end services card-->
+                </div>
+                <div class="col-sm-3">
+                    <!--start services card-->
+                    <div class="card mx-auto shadow-lg p-3 border-0 servicecard">
+  <img src="images/codelaptop.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title text-center">Macbook</h5>
+    <p class="card-text text-center">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <center><a href="#" class="btn btn-outline-danger">Know More</a></center>
+  </div>
+</div>
+                    <!--end services card-->
+                </div>
+                <div class="col-sm-3">
+                    <!--start services card-->
+                    <div class="card mx-auto shadow-lg p-3 border-0 servicecard">
+  <img src="images/0_z_BFZX98fkcu_Yfg.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title text-center">Chat GPT</h5>
+    <p class="card-text text-center">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <center><a href="#" class="btn btn-outline-danger">Know More</a></center>
+  </div>
+</div>
+                    <!--end services card-->
+                </div>
+                <div class="col-sm-3">
+                     <!--start services card-->
+                    <div class="card mx-auto shadow-lg p-3 border-0 servicecard">
+  <img src="images/Fotovergleich_2022_2967.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title text-center">phones brands</h5>
+    <p class="card-text text-center">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <center><a href="#" class="btn btn-outline-danger">Know More</a></center>
+  </div>
+</div>
+                    <!--end services card-->
+                </div>
+            </div>
+            </div>
+        </div>
+
+    </div>
+    <!--end services-->
+
+    <!--start about-->
+    <div class="row about bg-light py-4 "style=text-align:justify>
+    <div class="col-sm-10 mx-auto">
+      <p class="f-3 text-center">About <b class="text-mycolor1">Us</b></p>
+      <hr class="w-25 mx-auto"/>
+      Contrary to popular belief, Lorem Ipsum is not simply random text.
+       It has roots in a piece of classical Latin literature from 45 BC,
+        making it over 2000 years old. Richard McClintock, a Latin professor 
+        at Hampden-Sydney College in Virginia, looked up one of the more obscure
+         Latin words, consectetur, from a Lorem Ipsum passage, and going through 
+         the cites of the word in classical literature, discovered the undoubtable 
+         source. Lorem Ipsum comes from sections 1.10.32 and 1.10.33 of "de Finibus 
+         Bonorum et Malorum" (The Extremes of Good and Evil) by Cicero, written in 45 BC. 
+         This book is a treatise on the theory of ethics, very popular during the Renaissance. 
+         The first line of Lorem Ipsum, "Lorem ipsum dolor sit amet..", comes from a line in section 1.10.32.
+         The standard chunk of Lorem Ipsum used since the 1500s is reproduced below 
+        for those interested. Sections 1.10.32 and 1.10.33 from "de Finibus Bonorum et
+         Malorum" by Cicero are also reproduced in their exact original form, accompanied 
+        by English versions from the 1914 translation by H. Rackham.
+        </div>
+    </div>
+    
+    <!--end about-->
+
+    <!--start contactus-->
+    <div class="row contactus">
+        <p class="f-3 text-center">contact <b class="text-mycolor1"> Us</b></p>
+      <hr class="w-25 mx-auto"/>
+      <div class="col-sm-10 mx-auto">
+        <div class="row">
+            <div class="col-sm-7">
+                <input type="text" class="form-control t mb-3 border-0 shadow-lg"  placeholder="Name" name="name"/><br>
+                <input type="Email" class="form-control t mb-3 border-0 shadow-lg"  placeholder="Email" name="email"/><br>
+                <input type="Number" class="form-control t mb-3 border-0 shadow-lg"  placeholder="Mobile" name="mob"/><br>
+                <textarea class="form-control ta mb-3 border-0 shadow-lg" placeholder="Message.." name="msg"></textarea><br>
+                <input type="submit" value="Save" class="btn bg-mycolor1"/>
+            </div>
+            <div class="col-sm-5 bg-primary text-light p-5">
+              <h4>Let's Get in Touch</h4>
+              <!--start contactus first-->
+              <div class="row pt-2">
+                <div class="col-1">
+                  <i class="fa-solid fa-location-dot iccontact"></i>
+                </div>
+                <div class="col-11">
+                  <p class="ps-4">Sec, 5 Vikas Nagar Tedhi Puliya Ring Road Lucknow, 226022</p>
+                </div>
+              </div>
+              <!--end contactus first-->
+              <!--start contactus first-->
+              <div class="row pt-2">
+                <div class="col-1">
+                  <i class="fa-solid fa-location-dot iccontact"></i>
+                </div>
+                <div class="col-11">
+                  <p class="ps-4">Sec, 5 Vikas Nagar Tedhi Puliya Ring Road Lucknow, 226022</p>
+                </div>
+              </div>
+              <!--end contactus first-->
+              <!--start contactus first-->
+              <div class="row pt-2">
+                <div class="col-1">
+                  <i class="fa-solid fa-location-dot iccontact"></i>
+                </div>
+                <div class="col-11">
+                  <p class="ps-4">Sec, 5 Vikas Nagar Tedhi Puliya Ring Road Lucknow, 226022</p>
+                </div>
+              </div>
+              <!--end contactus first-->
+              <!--start contactus first-->
+              <div class="row pt-2">
+                <div class="col-1">
+                  <i class="fa-solid fa-location-dot iccontact"></i>
+                </div>
+                <div class="col-11">
+                  <p class="ps-4">Sec, 5 Vikas Nagar Tedhi Puliya Ring Road Lucknow, 226022</p>
+                </div>
+              </div>
+              <!--end contactus first-->
+              <!--start contactus first-->
+              <div class="row pt-2">
+                <div class="col-1">
+                  <i class="fa-solid fa-location-dot iccontact"></i>
+                </div>
+                <div class="col-11">
+                  <p class="ps-4">Sec, 5 Vikas Nagar Tedhi Puliya Ring Road Lucknow, 226022</p>
+                </div>
+              </div>
+              <!--end contactus first-->
+            </div>
+        </div>
+      </div>
+    </div>
+    <!--end contactus-->
+
+     <!--start gallery-->
+     <div class="row gallery py-4">
+        <p class="f-3 text-center">Image <b class="text-mycolor1"> Gallery</b></p>
+      <hr class="w-25 mx-auto"/>
+      <div class="col-sm-10 mx-auto">
+        <div class="row">
+            <!--start gallery image-->
+            <div class="col-sm-4 pt-2">
+                <img src="images/codelaptop.jpg" width="400px" class="img-thumbnall im" alt="">
+            </div>
+            <!--end gallery image-->
+            <!--start gallery image-->
+            <div class="col-sm-4 pt-2">
+                <img src="images/codelaptop.jpg" width="400px" class="img-thumbnall im" alt="">
+            </div>
+            <!--end gallery image-->
+            <!--start gallery image-->
+            <div class="col-sm-4 pt-2">
+                <img src="images/codelaptop.jpg" width="400px" class="img-thumbnall im" alt="">
+            </div>
+            <!--end gallery image-->
+        </div>
+        <div class="row pt-1">
+            <!--start gallery image-->
+            <div class="col-sm-4 pt-2">
+                <img src="images/codelaptop.jpg" width="400px" class="img-thumbnall im" alt="">
+            </div>
+            <!--end gallery image-->
+            <!--start gallery image-->
+            <div class="col-sm-4 pt-2">
+                <img src="images/codelaptop.jpg" width="400px" class="img-thumbnall im" alt="">
+            </div>
+            <!--end gallery image-->
+            <!--start gallery image-->
+            <div class="col-sm-4 pt-2">
+                <img src="images/codelaptop.jpg" width="400px" class="img-thumbnall im" alt="">
+            </div>
+            <!--end gallery image-->
+        </div>
+      </div>
+     </div>
+     <!--end gallery-->
+
+     <!--start team-->
+     <div class="row team">
+        <p class="f-3 text-center">Our<b class="text-mycolor1"> Team</b></p>
+      <hr class="w-25 mx-auto"/>
+      <div class="col-sm-10 mx-auto">
+        <div class="row">
+            <!--start team card-->
+            <div class="col-sm-4 text-center">
+                <div class="card mx-auto shadow-lg p-2" style="width: 18rem;">
+  <img src="images/pexels-italo-melo-881954-2379005.jpg" class="card-img-top imgteam img-fluid" alt="...">
+  <div class="card-body">
+    <h5 class="card-title text-center">Mohd Fardeen</h5>
+    <p class="card-text text-center">Software Engineer</p>
+    <p class="fs-5 p-1"><i class="fa-brands fa-facebook fs-5"></i>
+            <i class="fa-brands fa-instagram fs-5"></i>
+        <i class="fa-brands fa-twitter fs-5"></i>
+    <i class="fa-brands fa-whatsapp fs-5"></i></p>
+  </div>
+</div>
+            </div>
+            <!--end team card-->
+            <!--start team card-->
+            <div class="col-sm-4 text-center">
+                <div class="card mx-auto shadow-lg p-2" style="width: 18rem;">
+  <img src="images/pexels-italo-melo-881954-2379005.jpg" class="card-img-top imgteam img-fluid" alt="...">
+  <div class="card-body">
+    <h5 class="card-title text-center">Mohd Fardeen</h5>
+    <p class="card-text text-center">Software Engineer</p>
+    <p class="fs-5 p-1"><i class="fa-brands fa-facebook fs-5"></i>
+            <i class="fa-brands fa-instagram fs-5"></i>
+        <i class="fa-brands fa-twitter fs-5"></i>
+    <i class="fa-brands fa-whatsapp fs-5"></i></p>
+  </div>
+</div>
+            </div>
+            <!--end team card-->
+            <!--start team card-->
+            <div class="col-sm-4 text-center">
+                <div class="card mx-auto shadow-lg p-2" style="width: 18rem;">
+  <img src="images/pexels-italo-melo-881954-2379005.jpg" class="card-img-top imgteam img-fluid" alt="...">
+  <div class="card-body">
+    <h5 class="card-title text-center">Mohd Fardeen</h5>
+    <p class="card-text text-center">Software Engineer</p>
+    <p class="fs-5 p-1"><i class="fa-brands fa-facebook fs-5"></i>
+            <i class="fa-brands fa-instagram fs-5"></i>
+        <i class="fa-brands fa-twitter fs-5"></i>
+    <i class="fa-brands fa-whatsapp fs-5"></i></p>
+  </div>
+</div>
+            </div>
+            <!--end team card-->
+        </div>
+      </div>
+     </div>
+     <!--end team-->
+
+     <!--start category-->
+     <div class="row category py-4">
+        <p class="f-3 text-center">Our <b class="text-mycolor1"> category</b></p>
+      <hr class="w-25 mx-auto"/>
+      <div class="col-sm-10">
+        <div class="row">
+            <!--start category widget-->
+            <div class="col-sm-3 text-center">
+                <i class="fa-solid fa-user caticon p-4 fs-1 mb-3"></i>
+                <h3>20,000+</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab commodi, explicabo minus officia mollitia saepe expedita.</p>
+            </div>
+            <!--end category widget-->
+            <!--start category widget-->
+            <div class="col-sm-3 text-center">
+                <i class="fa-solid fa-user caticon p-4 fs-1 mb-3"></i>
+                <h3>20,000+</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab commodi, explicabo minus officia mollitia saepe expedita.</p>
+            </div>
+            <!--end category widget-->
+            <!--start category widget-->
+            <div class="col-sm-3 text-center">
+                <i class="fa-solid fa-user caticon p-4 fs-1 mb-3"></i>
+                <h3>20,000+</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab commodi, explicabo minus officia mollitia saepe expedita.</p>
+            </div>
+            <!--end category widget-->
+            <!--start category widget-->
+            <div class="col-sm-3 text-center">
+                <i class="fa-solid fa-user caticon p-4 fs-1 mb-3"></i>
+                <h3>20,000+</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab commodi, explicabo minus officia mollitia saepe expedita.</p>
+            </div>
+            <!--end category widget-->
+        </div>
+      </div>
+
+    
+     </div>
+     <!--end category-->
+
+     <!--Start Why Choose Us-->
+
+     <div class="row whyus">
+        <p class="f-3 text-center">Why <b class="text-mycolor1"> Choose Us</b></p>
+      <hr class="w-25 mx-auto"/>
+      <div class="col-sm-10 mx-auto">
+        <div class="row">
+            <div class="col-sm-5">
+                <img src="images/abcdf.png" class="img-fluid">
+            </div>
+            <div class="col-sm-7">
+                <div class="row pt-2">
+                    <!--Start Why Choose Us first-->
+                    <div class="col-sm-6">
+                        <div class="row pt-1">
+                            <div class="col-3">
+                              <i class="fa-solid fa-house whyic"></i>
+                            </div>
+                            <div class="col-9">
+                              <p class="ps-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis perferendis ea quo esse libero eius laboriosam 
+                                autem nostrum? Magnam consequatur libero repellendus ipsam iure saepe
+                                dignissimos expedita recusandae sunt eveniet!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!--End Why Choose Us first-->
+                    <!--Start Why Choose Us first-->
+                    <div class="col-sm-6">
+                        <div class="row pt-1">
+                            <div class="col-3">
+                              <i class="fa-solid fa-house whyic"></i>
+                            </div>
+                            <div class="col-9">
+                              <p class="ps-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis perferendis ea quo esse libero eius laboriosam 
+                                autem nostrum? Magnam consequatur libero repellendus ipsam iure saepe
+                                dignissimos expedita recusandae sunt eveniet!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!--End Why Choose Us first-->
+                    <!--Start Why Choose Us first-->
+                    <div class="col-sm-6">
+                        <div class="row pt-1">
+                            <div class="col-3">
+                              <i class="fa-solid fa-house whyic"></i>
+                            </div>
+                            <div class="col-9">
+                              <p class="ps-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis perferendis ea quo esse libero eius laboriosam 
+                                autem nostrum? Magnam consequatur libero repellendus ipsam iure saepe
+                                dignissimos expedita recusandae sunt eveniet!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!--End Why Choose Us first-->
+                    <!--Start Why Choose Us first-->
+                    <div class="col-sm-6">
+                        <div class="row pt-1">
+                            <div class="col-3">
+                              <i class="fa-solid fa-house whyic"></i>
+                            </div>
+                            <div class="col-9">
+                              <p class="ps-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis perferendis ea quo esse libero eius laboriosam 
+                                autem nostrum? Magnam consequatur libero repellendus ipsam iure saepe
+                                dignissimos expedita recusandae sunt eveniet!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!--End Why Choose Us first-->
+                </div>
+                <div class="row pt-1"></div>
+            </div>
+        </div>
+      </div>
+     </div>
+
+     <!--End Why Choose Us-->
+
+    <!--start ufootar-->
+    <div class="row ufootar bg-dark">
+       <div class="col-sm-10 mx-auto">
+        <div class="row">
+            <div class="col-sm-3 text-light p-3">
+                <h3>Contact Address</h3>
+                <p class="fs-5 pt-2">Sec 5 Vikas Nagar,<br/>
+                Tedhi Pulia, Ring road<br/>
+            Lucknow UP 226022</p>
+            <p><i class="fa-solid fa-phone"></i>+91-9451263858</p>
+            <p><i class="fa-solid fa-phone"></i>+91-9935513646</p>
+            <p class="fs-5 p-1"><i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-whatsapp"></i>
+            <i class="fa-brands fa-instagram"></i></p>
+            </div>
+            <div class="col-sm-3 text-light menutext" style="padding-top: 20px;">
+                <p class="menutext"><i class="fa-solid fa-arrow-right"></i> HOME</p>
+                <p class="menutext"><i class="fa-solid fa-arrow-right"></i> About Us</p>
+                <p class="menutext"><i class="fa-solid fa-arrow-right"></i> Services</p>
+                <p class="menutext"><i class="fa-solid fa-arrow-right"></i> Gallery</p>
+                <p class="menutext"><i class="fa-solid fa-arrow-right"></i> Category</p>
+            </div>
+            <div class="col-sm-3 text-light menutext" style="padding-top: 20px;">
+                <p class="menutext"><i class="fa-solid fa-arrow-right"></i> HOME</p>
+                <p class="menutext"><i class="fa-solid fa-arrow-right"></i> About Us</p>
+                <p class="menutext"><i class="fa-solid fa-arrow-right"></i> Services</p>
+                <p class="menutext"><i class="fa-solid fa-arrow-right"></i> Gallery</p>
+                <p class="menutext"><i class="fa-solid fa-arrow-right"></i> Category</p>
+            </div>
+            <div class="col-sm-3 p-3 text-light">
+                <h3>ABOUT US</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nemo repellendus eos eligendi, 
+                   ducimus dignissimos distinctio deserunt similique esse delectus,
+                   recusandae libero? Facilis vel minima fugit illo modi incidunt voluptate impedit!</p>
+            </div>
+        </div>
+       </div>
+    </div>
+     <!--end ufootar-->
+
+     <!--start bfootar-->
+     <div class="row bfootar bg-dark text-light text-center pt-3">
+        <span>Developed by | Mohd Fardeen &copy; <a href="http://www.techpile.in" target="_blank">Techpile Technology</a></span>
+     </div>
+     <!--end bfootar-->
+
+     
+     
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" 
+    crossorigin="anonymous"></script>
+  </body>
+</html>

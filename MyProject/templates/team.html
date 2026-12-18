@@ -1,0 +1,61 @@
+{% extends 'base.html '%}
+{% load static %}
+{% block content %}
+
+<!--start team-->
+     <div class="row team">
+        <p class="fs-3 text-center">Our<b class="text-mycolor1"> Team</b></p>
+      <hr class="w-25 mx-auto"/>
+      <div class="col-sm-10 mx-auto">
+        <div class="row">
+            <!--start team card-->
+            <div class="col-sm-4 text-center">
+                <div class="card mx-auto shadow-lg p-2" style="width: 18rem;">
+  <img src="{% static 'images/chief1.jpg' %}" class="card-img-top imgteam img-fluid" alt="...">
+  <div class="card-body">
+    <h5 class="card-title text-center">John D. Whittet</h5>
+    <p class="card-text text-center">chief</p>
+    <p class="fs-5 p-1"><i class="fa-brands fa-facebook fs-5"></i>
+            <i class="fa-brands fa-instagram fs-5"></i>
+        <i class="fa-brands fa-twitter fs-5"></i>
+    <i class="fa-brands fa-whatsapp fs-5"></i></p>
+  </div>
+</div>
+            </div>
+            <!--end team card-->
+            <!--start team card-->
+            <div class="col-sm-4 text-center">
+                <div class="card mx-auto shadow-lg p-2" style="width: 18rem;">
+  <img src="{% static 'images/me.jpg' %}" class="card-img-top imgteam img-fluid" alt="...">
+  <div class="card-body">
+    <h5 class="card-title text-center">Mohd Fardeen</h5>
+    <p class="card-text text-center">OWNER [Master Chief]</p>
+    <p class="fs-5 p-1"><i class="fa-brands fa-facebook fs-5"></i>
+            <i class="fa-brands fa-instagram fs-5"></i>
+        <i class="fa-brands fa-twitter fs-5"></i>
+    <i class="fa-brands fa-whatsapp fs-5"></i></p>
+  </div>
+</div>
+            </div>
+            <!--end team card-->
+            <!--start team card-->
+            <div class="col-sm-4 text-center">
+                <div class="card mx-auto shadow-lg p-2" style="width: 18rem;">
+  <img src="{% static 'images/chief2.jpg' %}" class="card-img-top imgteam img-fluid" alt="...">
+  <div class="card-body">
+    <h5 class="card-title text-center">Terry D. Scott</h5>
+    <p class="card-text text-center">Pro chief</p>
+    <p class="fs-5 p-1"><i class="fa-brands fa-facebook fs-5"></i>
+            <i class="fa-brands fa-instagram fs-5"></i>
+        <i class="fa-brands fa-twitter fs-5"></i>
+    <i class="fa-brands fa-whatsapp fs-5"></i></p>
+  </div>
+</div>
+            </div>
+            <!--end team card-->
+        </div>
+      </div>
+     </div>
+     <!--end team-->
+
+{% endblock %}

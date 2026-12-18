@@ -1,0 +1,86 @@
+{% extends 'base.html '%}
+
+{% block content %}
+
+<!--start contactus-->
+    <div class="row contactus">
+        <p class="f-3 text-center">contact <b class="text-mycolor1"> Us</b></p>
+      <hr class="w-25 mx-auto"/>
+      <div class="col-sm-10 mx-auto">
+        <div class="row">
+            <div class="col-sm-7">
+              <form method="post">
+                {% csrf_token %}
+                <input type="text" class="form-control t mb-3 border-0 shadow-lg"  placeholder="Name" name="name"/><br>
+                <input type="Email" class="form-control t mb-3 border-0 shadow-lg"  placeholder="Email.." name="email"/><br>
+                <input type="Number" class="form-control t mb-3 border-0 shadow-lg"  placeholder="Mobile" name="mob"/><br>
+                <textarea class="form-control ta mb-3 border-0 shadow-lg" name="msg" placeholder="Message.."></textarea><br>
+                <input type="submit" value="Save" class="btn bg-mycolor1"/>
+              </form>
+              <!--
+              {{x1}}<br/>
+              {{x2}}<br/>
+              {{x3}}<br/>
+              {{x4}}<br/>
+              -->
+            </div>
+            <div class="col-sm-5 bg-primary text-light p-5">
+              <h4>Let's Get in Touch</h4>
+              <!--start contactus first-->
+              <div class="row pt-2">
+                <div class="col-1">
+                  <i class="fa-solid fa-location-dot iccontact"></i>
+                </div>
+                <div class="col-11">
+                  <p class="ps-4">Sec, 5 Vikas Nagar Tedhi Puliya Ring Road Lucknow, 226022</p>
+                </div>
+              </div>
+              <!--end contactus first-->
+              <!--start contactus first-->
+              <div class="row pt-2">
+                <div class="col-1">
+                  <i class="fa-solid fa-location-dot iccontact"></i>
+                </div>
+                <div class="col-11">
+                  <p class="ps-4">Sec, 5 Vikas Nagar Tedhi Puliya Ring Road Lucknow, 226022</p>
+                </div>
+              </div>
+              <!--end contactus first-->
+              <!--start contactus first-->
+              <div class="row pt-2">
+                <div class="col-1">
+                  <i class="fa-solid fa-location-dot iccontact"></i>
+                </div>
+                <div class="col-11">
+                  <p class="ps-4">Sec, 5 Vikas Nagar Tedhi Puliya Ring Road Lucknow, 226022</p>
+                </div>
+              </div>
+              <!--end contactus first-->
+              <!--start contactus first-->
+              <div class="row pt-2">
+                <div class="col-1">
+                  <i class="fa-solid fa-location-dot iccontact"></i>
+                </div>
+                <div class="col-11">
+                  <p class="ps-4">Sec, 5 Vikas Nagar Tedhi Puliya Ring Road Lucknow, 226022</p>
+                </div>
+              </div>
+              <!--end contactus first-->
+              <!--start contactus first-->
+              <div class="row pt-2">
+                <div class="col-1">
+                  <i class="fa-solid fa-location-dot iccontact"></i>
+                </div>
+                <div class="col-11">
+                  <p class="ps-4">Sec, 5 Vikas Nagar Tedhi Puliya Ring Road Lucknow, 226022</p>
+                </div>
+              </div>
+              <!--end contactus first-->
+            </div>
+        </div>
+      </div>
+    </div>
+    <!--end contactus-->
+
+
+{% endblock %}
